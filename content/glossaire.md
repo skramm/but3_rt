@@ -30,24 +30,28 @@
 | Sigle |       |
 |-------|-------|
 | API   | Application Programming Interface |
-| BSD   | Berkeley Software Distribution |
+| BSD   | Berkeley Software Distribution    |
 | CI/CD | Continuous Integration/Continuous Deployment |
-| CMS   | Content Management System |
+| CMS   | Content Management System            |
+| CVE   | Common Vulnerabilities and Exposures |
 | FQDN  | Fully Qualified Domain Name |
-| GNU   | GNU's Not Unix! |
-| GPL   | GNU General Public License |
+| GNU   | GNU's Not Unix!             |
+| GPL   | GNU General Public License  |
+| IoT   | Internet of Things          |
 | IPC   | Inter-Process Communication |
-| OS    | Operating System |
+| OS    | Operating System            |
 | PCRE  | Perl-Compatible Regular Expressions |
-| POC   | Proof Of Concept (démonstrateur) |
+| POC   | Proof Of Concept (démonstrateur)    |
 | POSIX | Portable Operating System Interface |
-| RFC   | Request for Comments |
+| PCA   | Plan de Continuité d’Activité |
+| PRA   | Plan de Reprise d'Activité    |
+| RFC   | Request for Comments  |
 | RPC   | Remote Procedure Call |
-| SSH   | Secure SHell |
-| TLD   | Top Level Domain |
+| SSH   | Secure SHell          |
+| TLD   | Top Level Domain      |
 | URI   | Uniform Resource Identifier |
-| URL   | Uniform Resource Locator |
-| VM    | Virtual Machine |
+| URL   | Uniform Resource Locator    |
+| VM    | Virtual Machine             |
 
 
 ### 1.3 - ASCII ([table](https://en.wikipedia.org/wiki/ASCII#/media/File:USASCII_code_chart.svg))
