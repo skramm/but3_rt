@@ -183,5 +183,6 @@ Second letter → current package state:
 - https://help.ubuntu.com/community/SoftwareManagement
 - https://www.debian.org/doc/manuals/debian-handbook/sect.apt-get.en.html
 - https://www.debian.org/doc/manuals/debian-faq/pkgtools.en.html
+- https://www.it-connect.fr/les-fichiers-sources-list/
 
 
