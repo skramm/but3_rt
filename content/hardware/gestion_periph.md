@@ -19,10 +19,11 @@ Bus 001 Device 005: ID 10c4:ea60 Silicon Labs CP210x UART Bridge
 La connexion à la machine doit nécéssairement être percue par le kernel, on doit donc retrouver dans le log kernel l'entrée correspondante.
 Par exemple, avec cette commande exécutée juste après la connexion physique:
 ```
-$ dmesg | tail -30
+$ dmesg | tail -20
 ```
-On doit retrouver des lignes correspondant à la connexion de l'appareil:
+On doit retrouver des lignes correspondant à la connexion de l'appareil.
 
+Ici pour une imprimante, ça ressemblera à ceci:
 ```
 [1825902.034155] usb 1-3: new full-speed USB device number 48 using xhci_hcd
 [1825902.184274] usb 1-3: New USB device found, idVendor=0922, idProduct=0027, bcdDevice= 1.12
@@ -51,8 +52,10 @@ On peut ensuite vérifier le driver avec la commande
 ```
 $ udevadm info -a -n /dev/usb/lp0
 ```
-
 (Remplacer le chemin `/dev/usb/lp0` par celui trouvé plus haut).
+
+L'option `-n` permettant de préciser le périphérique qui nous intéresse, et `-a` indiquant que l'on souhaite une énumération complète
+(on peut aussi essayer sans cette dernière option).
 
 On peut ensuite avoir des infos sur le driver avec:
 ```
